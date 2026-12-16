@@ -204,11 +204,15 @@ section {
   gap: 20px;
 }
 
-.equipe-foto-section {
-  background-color: #ece5d8;
+.equipe-foto-titulo {
+  margin: 48px 0 20px;
+  text-align: center;
+  font-size: 1.4rem;
 }
 
 .equipe-foto-card {
+  max-width: 760px;
+  margin: 0 auto;
   background: var(--branco);
   padding: 20px;
   border-radius: 18px;
