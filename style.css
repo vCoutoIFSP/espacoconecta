@@ -205,6 +205,50 @@ section {
   gap: 20px;
 }
 
+/* Matriz SWOT */
+.swot-matriz {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.swot-ambiente {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+}
+
+.swot-ambiente > h3 {
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.swot-card {
+  background: var(--branco);
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: var(--sombra);
+  border-top: 4px solid var(--verde);
+}
+
+.swot-card h4 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+.swot-card ul {
+  padding-left: 20px;
+}
+
+.swot-card li + li {
+  margin-top: 6px;
+}
+
+.swot-fraquezas,
+.swot-ameacas {
+  border-top-color: var(--marrom);
+}
+
 .card {
   background: var(--branco);
   border-radius: 18px;
@@ -399,6 +443,9 @@ footer {
   .mapa-box, .persona-detalhe {
     grid-template-columns: 1fr;
     text-align: center;
+  }
+  .swot-matriz {
+    grid-template-columns: 1fr;
   }
   .persona-detalhe img {
     margin: 0 auto;

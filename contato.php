@@ -85,6 +85,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         <li><a href="index.html">Início</a></li>
         <li><a href="quem-somos.html">Quem Somos</a></li>
         <li><a href="personas.html">Personas</a></li>
+        <li><a href="index.html#analise-swot">Análise SWOT</a></li>
         <li><a href="contato.php" class="ativo">Contatos e Fale Conosco</a></li>
       </ul>
     </nav>
