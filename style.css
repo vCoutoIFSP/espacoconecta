@@ -122,10 +122,9 @@ section {
   background: var(--marrom);
 }
 
-/* 1ª Dobra - Hero com Foto da Equipe no IFSP */
+/* 1ª Dobra - Hero */
 .dobra-1-hero {
-  background: linear-gradient(120deg, rgba(23, 63, 53, 0.92), rgba(47, 128, 103, 0.72)),
-              url('img/equipe-ifsp-guarulhos.jpg') center/cover no-repeat;
+  background: linear-gradient(120deg, rgba(23, 63, 53, 0.92), rgba(47, 128, 103, 0.72));
   min-height: 78vh;
   display: flex;
   align-items: center;
@@ -203,6 +202,31 @@ section {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;
+}
+
+.equipe-foto-section {
+  background-color: #ece5d8;
+}
+
+.equipe-foto-card {
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: var(--sombra);
+}
+
+.equipe-foto-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.equipe-foto-card figcaption {
+  margin-top: 14px;
+  color: var(--texto-suave);
+  text-align: center;
+  font-weight: 600;
 }
 
 /* Matriz SWOT */

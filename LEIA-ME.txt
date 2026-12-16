@@ -10,14 +10,14 @@ Estrutura de arquivos no pacote:
 6. banco.sql        -> Script para criação do banco de dados e tabela no phpMyAdmin
 7. img/             -> Pasta para adicionar as fotos reais da equipe
 
-Como configurar as fotos na pasta img/:
-- Salve a foto da equipe no campus como: img/equipe-ifsp-guarulhos.jpg
-- Salve as fotos individuais como:
+Fotos utilizadas na pasta img/:
+- Foto da equipe no campus: img/foto_juntos_IFSP.jpeg
+- Fotos individuais:
   - img/victor.jpg
-  - img/arthur.jpg
-  - img/mick.jpg
-  - img/cayo.jpg
-  - img/vmartins.jpg
+  - img/Arthur.jpeg
+  - img/Michel.jpeg
+  - img/Cayo.jpeg
+  - img/Vinicius.jpeg
 (Caso alguma foto ainda não esteja na pasta, o sistema carrega automaticamente avatares personalizados com as iniciais).
 
 Como configurar o Banco de Dados e E-mail:
