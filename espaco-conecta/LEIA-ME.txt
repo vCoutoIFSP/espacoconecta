@@ -1,0 +1,26 @@
+INSTRUÇÕES PARA INSTALAÇÃO DO PORTAL ESPAÇO CONECTA
+=====================================================
+
+Estrutura de arquivos no pacote:
+1. index.html       -> Página principal com Hero moderno, Identidade, Análise SWOT enriquecida + Cruzamento Estratégico, Ações de Extensão, Equipe e Localização
+2. quem-somos.html  -> História da startup no IFSP Guarulhos + 4 ações de extensão detalhadas
+3. personas.html    -> Perfil detalhado de cada integrante da equipe com tags de competências
+4. contato.php      -> Formulário integrado com MySQL e envio de e-mail ao Scrum Master
+5. style.css        -> Design system moderno e responsivo do Espaço Conecta
+6. script.js        -> Menu mobile acessível e animações suaves de entrada
+7. banco.sql        -> Script para criação do banco de dados e tabela no phpMyAdmin
+8. img/             -> Pasta com as fotos reais da equipe
+
+Fotos utilizadas na pasta img/:
+- Foto da equipe no campus: img/foto_juntos_IFSP.jpeg (já incluída)
+- Fotos individuais:
+  - img/victor.jpg
+  - img/Arthur.jpeg
+  - img/Michel.jpeg
+  - img/Cayo.jpeg
+  - img/Vinicius.jpeg
+(Caso alguma foto individual ainda não esteja na pasta, o sistema carrega automaticamente avatares personalizados com as iniciais).
+
+Como configurar o Banco de Dados e E-mail:
+1. Acesse o phpMyAdmin da hospedagem e importe o arquivo 'banco.sql'.
+2. Abra o arquivo 'contato.php' e atualize as variáveis $host, $usuario, $senha, $banco e $email_scrum_master nas primeiras linhas, se necessário.
