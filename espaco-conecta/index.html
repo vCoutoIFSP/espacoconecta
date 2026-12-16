@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Espaço Conecta — Núcleo de extensão em engenharia de software e segurança da informação do IFSP Campus Guarulhos.">
+  <title>Espaço Conecta | Tecnologia e Extensão — IFSP Guarulhos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar" aria-label="Navegação Principal">
+      <a href="index.html" class="brand">
+        <img src="https://iili.io/nP1xgqB.png" alt="Logo Espaço Conecta">
+        <span class="brand-text">
+          <span class="brand-name">Espaço Conecta</span>
+          <span class="brand-sub">IFSP Campus Guarulhos</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="ativo">Início</a></li>
+        <li><a href="quem-somos.html">Quem Somos</a></li>
+        <li><a href="personas.html">Personas</a></li>
+        <li><a href="#analise-swot">Análise SWOT</a></li>
+        <li><a href="contato.php" class="nav-cta">Fale Conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1ª DOBRA: Hero Arquitetural -->
+    <section class="hero" id="dobra-1">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">Núcleo de Extensão — IFSP Campus Guarulhos</span>
+          <h1>Engenharia de software e segurança da informação para o terceiro setor.</h1>
+          <p class="hero-desc">
+            Desenvolvemos sistemas web, automação de dados e consultoria em LGPD para ONGs, projetos sociais e redes de voluntariado, aplicando governança ágil e arquitetura de baixo custo.
+          </p>
+          <div class="hero-actions">
+            <a href="quem-somos.html" class="btn">Conhecer o núcleo &rarr;</a>
+            <a href="#analise-swot" class="btn btn-outline">Diagnóstico SWOT</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>4 frentes</strong>
+              <span>Consultoria, capacitação, serviços e engenharia</span>
+            </div>
+            <div class="metric-item">
+              <strong>5 especialistas</strong>
+              <span>Ágil, front-end, dados, gestão e infraestrutura</span>
+            </div>
+            <div class="metric-item">
+              <strong>LGPD &amp; Scrum</strong>
+              <span>Conformidade legal e entregas iterativas</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <img src="img/foto_juntos_IFSP.jpeg" alt="Integrantes do Espaço Conecta no IFSP Campus Guarulhos">
+          <figcaption>
+            <span>Equipe Espaço Conecta — IFSP Campus Guarulhos</span>
+            <span>Curricularização da Extensão</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2ª DOBRA: Identidade Institucional -->
+    <section id="dobra-2">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Identidade Institucional</span>
+          <h2 class="section-title">Missão, Visão e Valores</h2>
+          <p class="section-subtitle">Diretrizes operacionais que orientam o desenvolvimento de sistemas e o relacionamento com entidades parceiras.</p>
+        </div>
+
+        <div class="identity-grid reveal">
+          <article class="identity-col">
+            <span class="identity-index">01</span>
+            <h3>Missão</h3>
+            <p>Conectar pessoas que precisam de apoio a voluntários e instituições por meio de sistemas digitais simples, transparentes e seguros.</p>
+          </article>
+
+          <article class="identity-col">
+            <span class="identity-index">02</span>
+            <h3>Visão</h3>
+            <p>Consolidar-se como plataforma de referência nacional em mobilização voluntária e suporte tecnológico ao terceiro setor.</p>
+          </article>
+
+          <article class="identity-col">
+            <span class="identity-index">03</span>
+            <h3>Valores</h3>
+            <ul class="clean-list">
+              <li>Decisões técnicas centradas nas necessidades reais das pessoas.</li>
+              <li>Segurança da informação e transparência no tratamento de dados.</li>
+              <li>Acessibilidade digital para públicos com diferentes níveis técnicos.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3ª DOBRA: Matriz SWOT 2x2 Contínua -->
+    <section id="analise-swot" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Diagnóstico Estratégico</span>
+          <h2 class="section-title">Análise SWOT</h2>
+          <p class="section-subtitle">Avaliação dos fatores internos e externos da operação do Espaço Conecta no contexto do IFSP Campus Guarulhos.</p>
+        </div>
+
+        <div class="swot-matrix reveal">
+          <article class="swot-cell">
+            <span class="swot-meta">Ambiente Interno</span>
+            <h3>Forças</h3>
+            <ul class="swot-list">
+              <li>Equipe multidisciplinar em ágil, front-end, dados, gestão e infraestrutura.</li>
+              <li>Respaldo institucional do Núcleo de Extensão do IFSP Campus Guarulhos.</li>
+              <li>Atuação direta em segurança da informação e adequação à LGPD.</li>
+              <li>Portfólio completo: consultoria, capacitação, sistemas, APIs REST e IoT.</li>
+              <li>Operação de baixo custo baseada em ferramentas open-source e Scrum.</li>
+              <li>Propósito social alinhado a acessibilidade e inclusão digital.</li>
+            </ul>
+          </article>
+
+          <article class="swot-cell swot-negativo">
+            <span class="swot-meta">Ambiente Interno</span>
+            <h3>Fraquezas</h3>
+            <ul class="swot-list">
+              <li>Modelo sem fins lucrativos dependente de editais ou parcerias financeiras.</li>
+              <li>Marca ainda restrita ao ecossistema acadêmico de Guarulhos.</li>
+              <li>Disponibilidade horária limitada pela rotina acadêmica dos graduandos.</li>
+              <li>Capacidade restrita de suporte contínuo para múltiplas ONGs em paralelo.</li>
+              <li>Infraestrutura própria inicial enxuta para escalar hospedagem.</li>
+            </ul>
+          </article>
+
+          <article class="swot-cell">
+            <span class="swot-meta">Ambiente Externo</span>
+            <h3>Oportunidades</h3>
+            <ul class="swot-list">
+              <li>Crescimento da cultura de voluntariado conectado por plataformas digitais.</li>
+              <li>Alta carência de sites, bancos de dados e automação no terceiro setor.</li>
+              <li>Parcerias corporativas ligadas a agendas ESG e voluntariado empresarial.</li>
+              <li>Rede regional de ONGs e coletivos em Guarulhos com indicação mútua.</li>
+              <li>Demanda por oficinas de letramento digital e prevenção a golpes online.</li>
+              <li>Editais públicos de fomento e bolsas para curricularização da extensão.</li>
+            </ul>
+          </article>
+
+          <article class="swot-cell swot-negativo">
+            <span class="swot-meta">Ambiente Externo</span>
+            <h3>Ameaças</h3>
+            <ul class="swot-list">
+              <li>Incidentes de vazamento ou fraudes digitais comprometendo a confiança.</li>
+              <li>Exigências rigorosas da LGPD sobre dados de públicos vulneráveis.</li>
+              <li>Engajamento intermitente e rotatividade de voluntários nos projetos.</li>
+              <li>Concorrência com plataformas nacionais de maior orçamento de divulgação.</li>
+              <li>Desigualdade de acesso a conectividade e equipamentos pelo público-alvo.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="swot-synthesis reveal">
+          <p class="swot-synthesis-title">Direcionamento Estratégico — Cruzamento SWOT</p>
+          <div class="swot-synthesis-grid">
+            <div class="synthesis-col">
+              <span class="synthesis-label">Ofensiva (Forças + Oportunidades)</span>
+              <p>Direcionar a equipe multidisciplinar do IFSP para suprir a carência digital de ONGs em Guarulhos com soluções de baixo custo.</p>
+            </div>
+            <div class="synthesis-col">
+              <span class="synthesis-label">Reforço (Fraquezas + Oportunidades)</span>
+              <p>Ampliar visibilidade e financiamento via parcerias ESG, editais de extensão e oficinas abertas à comunidade.</p>
+            </div>
+            <div class="synthesis-col">
+              <span class="synthesis-label">Defensiva (Forças + Ameaças)</span>
+              <p>Aplicar boas práticas de segurança da informação e governança ágil para assegurar conformidade com a LGPD.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4ª DOBRA: Ações de Extensão -->
+    <section id="dobra-3">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Portfólio de Atuação</span>
+          <h2 class="section-title">Ações de Extensão</h2>
+          <p class="section-subtitle">Quatro frentes técnicas estruturadas para apoiar entidades sociais, coletivos e a comunidade externa.</p>
+        </div>
+
+        <div class="services-grid reveal">
+          <a href="quem-somos.html#consultoria" class="service-item">
+            <span class="service-num">01</span>
+            <h3>Consultoria</h3>
+            <p>Diagnóstico digital, governança ágil (Scrum/Kanban), adequação à LGPD e segurança da informação.</p>
+            <span class="link-arrow">Ver escopo &rarr;</span>
+          </a>
+
+          <a href="quem-somos.html#capacitacao" class="service-item">
+            <span class="service-num">02</span>
+            <h3>Capacitação</h3>
+            <p>Oficinas práticas em ferramentas digitais, prevenção a golpes virtuais e gestão de dados para voluntários.</p>
+            <span class="link-arrow">Ver escopo &rarr;</span>
+          </a>
+
+          <a href="quem-somos.html#prestacao-servico" class="service-item">
+            <span class="service-num">03</span>
+            <h3>Prestação de Serviço</h3>
+            <p>Portais institucionais, modelagem MySQL/SQLite, automação de relatórios em Python e suporte técnico.</p>
+            <span class="link-arrow">Ver escopo &rarr;</span>
+          </a>
+
+          <a href="quem-somos.html#projetos-engenharia" class="service-item">
+            <span class="service-num">04</span>
+            <h3>Projetos de Engenharia</h3>
+            <p>Arquitetura sob medida, APIs REST, integração com sensores IoT e administração de servidores.</p>
+            <span class="link-arrow">Ver escopo &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5ª DOBRA: Equipe -->
+    <section id="dobra-4" class="section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Corpo Técnico</span>
+          <h2 class="section-title">Nossa Equipe</h2>
+          <p class="section-subtitle">Graduandos do IFSP Campus Guarulhos responsáveis pela condução técnica e operacional dos projetos.</p>
+        </div>
+
+        <div class="team-grid reveal">
+          <a href="personas.html#victor" class="member-card">
+            <div class="member-photo-wrap">
+              <img src="img/victor.jpg" onerror="this.src='https://ui-avatars.com/api/?name=Victor+Couto&background=0e2a22&color=fff&size=240'" alt="Victor Couto" class="member-photo photo-victor">
+            </div>
+            <h3>Victor Couto</h3>
+            <span class="member-role">Scrum Master &amp; Agile Coach</span>
+            <p>Governança ágil, Atlassian (Jira/Confluence), Python, Flask e dados.</p>
+          </a>
+
+          <a href="personas.html#arthur" class="member-card">
+            <div class="member-photo-wrap">
+              <img src="img/Arthur.jpeg" onerror="this.src='https://ui-avatars.com/api/?name=Arthur+Souza+Carvalho&background=1d5c49&color=fff&size=240'" alt="Arthur Souza Carvalho" class="member-photo photo-arthur">
+            </div>
+            <h3>Arthur Souza Carvalho</h3>
+            <span class="member-role">Front-End &amp; Banco de Dados</span>
+            <p>HTML, CSS, JavaScript, Java, linguagem C, MySQL e Git.</p>
+          </a>
+
+          <a href="personas.html#mick" class="member-card">
+            <div class="member-photo-wrap">
+              <img src="img/Michel.jpeg" onerror="this.src='https://ui-avatars.com/api/?name=Michael+Barbosa&background=9c4f34&color=fff&size=240'" alt="Michael Barbosa das Chagas Leite" class="member-photo photo-michael">
+            </div>
+            <h3>Michael Barbosa</h3>
+            <span class="member-role">Dados &amp; Automação</span>
+            <p>Python (Pandas), scripts de automação, C e consultas SQL/MySQL.</p>
+          </a>
+
+          <a href="personas.html#cayo" class="member-card">
+            <div class="member-photo-wrap">
+              <img src="img/Cayo.jpeg" onerror="this.src='https://ui-avatars.com/api/?name=Cayo+Pardos+Lastiri&background=0e2a22&color=fff&size=240'" alt="Cayo Pardos Lastiri" class="member-photo photo-cayo">
+            </div>
+            <h3>Cayo Pardos Lastiri</h3>
+            <span class="member-role">Gestão &amp; Programação C</span>
+            <p>Linguagem C, gerenciamento de recursos e organização de equipe.</p>
+          </a>
+
+          <a href="personas.html#vmartins" class="member-card">
+            <div class="member-photo-wrap">
+              <img src="img/Vinicius.jpeg" onerror="this.src='https://ui-avatars.com/api/?name=Vinicius+Martins+Pereira&background=1d5c49&color=fff&size=240'" alt="Vinicius Martins Pereira" class="member-photo photo-vinicius">
+            </div>
+            <h3>Vinicius Martins Pereira</h3>
+            <span class="member-role">Full-Stack &amp; Infraestrutura</span>
+            <p>Java, Node.js, Laravel, SQL/MongoDB, IoT e servidores.</p>
+          </a>
+        </div>
+
+        <div class="team-footer-bar reveal">
+          <p>Consulte a formação acadêmica, competências detalhadas e experiências de cada integrante na página de perfis.</p>
+          <a href="personas.html" class="link-arrow">Ver perfis completos &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6ª DOBRA: Localização -->
+    <section id="dobra-5">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Sede Institucional</span>
+          <h2 class="section-title">Localização</h2>
+        </div>
+
+        <div class="location-grid reveal">
+          <div>
+            <ul class="location-meta">
+              <li>
+                <strong>Instituição</strong>
+                IFSP — Campus Guarulhos
+              </li>
+              <li>
+                <strong>Endereço</strong>
+                Av. Salgado Filho, 3501 — Centro, Guarulhos - SP, CEP 07115-000
+              </li>
+              <li>
+                <strong>Núcleo</strong>
+                Núcleo de Extensão em Desenvolvimento e Segurança de Sistemas para Internet
+              </li>
+              <li>
+                <strong>Atendimento</strong>
+                Segunda a sexta-feira, em horário acadêmico
+              </li>
+            </ul>
+            <a href="contato.php" class="btn">Entrar em contato &rarr;</a>
+          </div>
+
+          <div class="mapa-iframe">
+            <iframe
+              title="Mapa do IFSP Campus Guarulhos"
+              src="https://www.google.com/maps?q=Av.+Salgado+Filho,+3501+-+Guarulhos+-+SP&output=embed"
+              allowfullscreen=""
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Espaço Conecta</div>
+          <p>Núcleo acadêmico de tecnologia social, engenharia de software e segurança da informação do IFSP Campus Guarulhos.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="quem-somos.html">Quem Somos</a></li>
+            <li><a href="personas.html">Personas</a></li>
+            <li><a href="index.html#analise-swot">Análise SWOT</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Extensão</h4>
+          <ul class="footer-links">
+            <li><a href="quem-somos.html#consultoria">Consultoria e LGPD</a></li>
+            <li><a href="quem-somos.html#capacitacao">Capacitação</a></li>
+            <li><a href="quem-somos.html#prestacao-servico">Prestação de Serviço</a></li>
+            <li><a href="contato.php">Fale Conosco</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Espaço Conecta — IFSP Campus Guarulhos.</span>
+        <span>Curricularização da Extensão</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
